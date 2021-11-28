@@ -1,0 +1,1 @@
+double click  UpdataScript.csproj to open the project
